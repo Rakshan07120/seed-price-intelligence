@@ -1,0 +1,10 @@
+streamlit>=1.40
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+plotly>=5.18
+matplotlib>=3.8
+xgboost>=2.0        # optional: the app falls back gracefully if it is not installed
+pytest>=8.0         # only needed to run the test-suite
